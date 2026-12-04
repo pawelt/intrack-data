@@ -1,11 +1,10 @@
 
 {
-  "date": "2026-12-04T16:45:18.981Z",
+  "date": "2026-12-04T23:39:37.594Z",
   "name": "ODIN Global D",
   "page": "https://live.euronext.com/en/product/fund/NO0010732852.ODGLOBD-WOMF",
   "data": [
-    {"time":"2026-11-03 01:00","price":296.58359999999999,"volume":""},
-    {"time":"2026-11-04 01:00","price":298.60169999999999,"volume":0},
+    {"time":"2026-11-04 01:00","price":298.60169999999999,"volume":""},
     {"time":"2026-11-05 01:00","price":288.4957,"volume":0},
     {"time":"2026-11-06 01:00","price":294.54919999999998,"volume":0},
     {"time":"2026-11-09 01:00","price":301.9624,"volume":0},
