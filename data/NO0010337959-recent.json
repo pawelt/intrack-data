@@ -1,11 +1,10 @@
 
 {
-  "date": "2026-12-03T11:02:24.260Z",
+  "date": "2026-12-04T07:36:11.469Z",
   "name": "DNB USA Indeks A",
   "page": "https://live.euronext.com/nb/product/funds/NO0010337959.DIUSA-WOMF",
   "data": [
-    {"time":"2026-11-02 01:00","price":811.96774900000003,"volume":""},
-    {"time":"2026-11-03 01:00","price":816.439032,"volume":0},
+    {"time":"2026-11-03 01:00","price":816.439032,"volume":""},
     {"time":"2026-11-04 01:00","price":826.28736600000002,"volume":0},
     {"time":"2026-11-05 01:00","price":792.78778599999998,"volume":0},
     {"time":"2026-11-06 01:00","price":807.89401999999995,"volume":0},
