@@ -1,6 +1,6 @@
 
 {
-  "date": "2026-12-04T07:36:11.857Z",
+  "date": "2026-12-04T16:45:19.130Z",
   "name": "ODIN Eiendom D",
   "page": "https://live.euronext.com/en/product/fund/NO0010748155.ODEIEND-WOMF",
   "data": [
@@ -25,7 +25,8 @@
     {"time":"2026-11-27 01:00","price":194.81710000000001,"volume":0},
     {"time":"2026-11-30 01:00","price":192.43549999999999,"volume":0},
     {"time":"2026-12-01 01:00","price":193.39009999999999,"volume":0},
-    {"time":"2026-12-02 01:00","price":194.1806,"volume":0}
+    {"time":"2026-12-02 01:00","price":194.1806,"volume":0},
+    {"time":"2026-12-03 01:00","price":194.0325,"volume":0}
   ]
 }
     
