@@ -1,6 +1,6 @@
 
 {
-  "date": "2026-12-09T23:14:53.050Z",
+  "date": "2026-12-10T13:37:48.648Z",
   "name": "DNB Europa Indeks A",
   "page": "https://live.euronext.com/en/product/funds/NO0008001872.DKEUROP-WOMF",
   "data": [
@@ -25,7 +25,8 @@
     {"time":"2026-12-03 01:00","price":332.89690100000001,"volume":0},
     {"time":"2026-12-04 01:00","price":335.34731099999999,"volume":0},
     {"time":"2026-12-07 01:00","price":334.06365299999999,"volume":0},
-    {"time":"2026-12-08 01:00","price":332.840754,"volume":0}
+    {"time":"2026-12-08 01:00","price":332.840754,"volume":0},
+    {"time":"2026-12-09 01:00","price":332.78985299999999,"volume":0}
   ]
 }
     

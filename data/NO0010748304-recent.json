@@ -1,6 +1,6 @@
 
 {
-  "date": "2026-12-09T23:14:53.242Z",
+  "date": "2026-12-10T13:37:48.838Z",
   "name": "ODIN Sverige D",
   "page": "https://live.euronext.com/en/product/fund/NO0010748304.ODSVERID-WOMF",
   "data": [
@@ -25,7 +25,8 @@
     {"time":"2026-12-03 01:00","price":322.54989999999998,"volume":0},
     {"time":"2026-12-04 01:00","price":323.8082,"volume":0},
     {"time":"2026-12-07 01:00","price":322.28429999999997,"volume":0},
-    {"time":"2026-12-08 01:00","price":321.0197,"volume":0}
+    {"time":"2026-12-08 01:00","price":321.0197,"volume":0},
+    {"time":"2026-12-09 01:00","price":321.18729999999999,"volume":0}
   ]
 }
     
