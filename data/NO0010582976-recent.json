@@ -1,11 +1,10 @@
 
 {
-  "date": "2026-12-12T01:19:01.840Z",
+  "date": "2026-12-12T23:28:41.812Z",
   "name": "DNB Norge Indeks A",
   "page": "https://live.euronext.com/nb/product/funds/NO0010582976.DKNORIX-WOMF",
   "data": [
-    {"time":"2026-11-11 01:00","price":586.104782,"volume":""},
-    {"time":"2026-11-12 01:00","price":586.11910399999999,"volume":0},
+    {"time":"2026-11-12 01:00","price":586.11910399999999,"volume":""},
     {"time":"2026-11-13 01:00","price":587.57442200000003,"volume":0},
     {"time":"2026-11-16 01:00","price":585.17458699999997,"volume":0},
     {"time":"2026-11-17 01:00","price":583.15299400000004,"volume":0},
