@@ -1,6 +1,6 @@
 
 {
-  "date": "2026-12-17T00:46:14.342Z",
+  "date": "2026-12-17T14:57:54.384Z",
   "name": "ODIN USA D",
   "page": "https://live.euronext.com/en/product/fund/NO0010775729.ODODUSD-WOMF",
   "data": [
@@ -24,7 +24,8 @@
     {"time":"2026-12-10 01:00","price":328.24810000000002,"volume":0},
     {"time":"2026-12-11 01:00","price":331.0111,"volume":0},
     {"time":"2026-12-14 01:00","price":329.88290000000001,"volume":0},
-    {"time":"2026-12-15 01:00","price":324.8811,"volume":0}
+    {"time":"2026-12-15 01:00","price":324.8811,"volume":0},
+    {"time":"2026-12-16 01:00","price":331.5136,"volume":0}
   ]
 }
     
