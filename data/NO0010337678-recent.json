@@ -1,11 +1,10 @@
 
 {
-  "date": "2026-12-23T21:07:15.543Z",
+  "date": "2026-12-24T02:17:58.314Z",
   "name": "DNB Teknologi A",
   "page": "https://live.euronext.com/nb/product/funds/NO0010337678.DINOTEC-WOMF",
   "data": [
-    {"time":"2026-11-20 01:00","price":6906.3973100000003,"volume":""},
-    {"time":"2026-11-23 01:00","price":7360.351216,"volume":0},
+    {"time":"2026-11-23 01:00","price":7360.351216,"volume":""},
     {"time":"2026-11-24 01:00","price":7243.0534710000002,"volume":0},
     {"time":"2026-11-25 01:00","price":7203.9648749999997,"volume":0},
     {"time":"2026-11-27 01:00","price":7374.6637460000002,"volume":0},
